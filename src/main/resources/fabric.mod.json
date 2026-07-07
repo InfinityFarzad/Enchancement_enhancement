@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "enchancement-enhancement",
+	"version": "${version}",
+	"name": "Enchancement Enhancement",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/enchancement-enhancement/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.architektum.ench_enh.EnchancementEnhancement"
+		],
+		"fabric-datagen": [
+			"net.architektum.ench_enh.EnchancementEnhancementDataGenerator"
+		],
+		"mixinsquared-adjuster": [
+			"net.architektum.ench_enh.ModMixinReadjuster"
+		]
+	},
+	"mixins": [
+		"enchancement-enhancement.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
